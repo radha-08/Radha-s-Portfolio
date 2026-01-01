@@ -1,73 +1,39 @@
-# Welcome to your Lovable project
+🌟 Radha Preethi – Full Stack Developer Portfolio
 
-## Project info
+Welcome to my personal portfolio project!
+This application showcases my skills, projects, and experience as a Full Stack Developer, built with a modern tech stack and focused on performance, responsiveness, and clean UI.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+🔗 Live Website:
+👉 https://radhapreethi-portfolio.netlify.app/
 
-## How can I edit this code?
+📌 Project Overview
 
-There are several ways of editing your application.
+This portfolio highlights:
 
-**Use Lovable**
+My professional profile and experience
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+Technical skills and tools
 
-Changes made via Lovable will be committed automatically to this repo.
+Featured projects
 
-**Use your preferred IDE**
+Contact and social links
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Smooth animations and modern UI design
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+The project is optimized for both desktop and mobile devices.
 
-Follow these steps:
+🛠️ Technologies Used
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+This project is built using:
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+⚡ Vite – Fast build tool
 
-# Step 3: Install the necessary dependencies.
-npm i
+⚛️ React – Component-based UI
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+🟦 TypeScript – Type-safe JavaScript
 
-**Edit a file directly in GitHub**
+🎨 Tailwind CSS – Utility-first styling
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+🧩 shadcn/ui – Reusable UI components
 
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+🎞️ Framer Motion – Animations
